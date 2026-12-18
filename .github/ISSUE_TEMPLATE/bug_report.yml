@@ -1,0 +1,34 @@
+name: Zgłoś błąd
+description: Coś nie działa tak, jak powinno w Dyktomaku? Opisz krótko problem.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Wersja Dyktomaka
+      description: Sprawdź numer wersji w oknie aplikacji lub w menu paska (np. 0.6.0).
+      placeholder: "0.6.0"
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Wersja macOS i model Maca
+      description: Np. macOS 15.2, MacBook Air M2 16 GB.
+      placeholder: "macOS 15, MacBook Pro M3 24 GB"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Co się stało?
+      description: Opisz krótko, co poszło nie tak i czego oczekiwałeś.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Jak odtworzyć problem?
+      description: Jeśli problem się powtarza, napisz w kilku krokach, jak go wywołać.
+    validations:
+      required: false
